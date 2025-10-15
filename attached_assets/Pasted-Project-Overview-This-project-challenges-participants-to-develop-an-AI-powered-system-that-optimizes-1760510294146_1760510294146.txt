@@ -1,0 +1,38 @@
+Project Overview This project challenges participants to develop an AI-powered system that optimizes building energy consumption by analyzing the intersection of HVAC runtime, class scheduling, and energy usage patterns. The system will identify opportunities to reduce energy waste in university buildings by automatically detecting when heating and cooling systems are running unnecessarily during unoccupied periods. The goal is to achieve 5-10% energy savings across the CSU system, which could translate to significant cost savings given the scale of university operations.
+
+Project Objectives - Analyze correlations between HVAC runtime, class schedules, and actual energy consumption - Identify periods when buildings are being conditioned unnecessarily (e.g., weekends, holidays, off-hours) - Develop predictive models to optimize building operations based on occupancy patterns - Create automated alerts for facilities management when energy usage patterns indicate inefficiencies - Scale the solution across multiple university buildings and campuses
+
+Current Workflow - Facilities managers manually monitor building systems and play "whack-a-mole" with energy inefficiencies - No automated correlation between class schedules and HVAC operations - Energy usage patterns are reviewed reactively rather than proactively - Schedule changes and special events often result in systems continuing to run unnecessarily
+
+Key Pain Points - Buildings consume energy when unoccupied due to schedule creep and forgotten overrides - Lack of real-time feedback between occupancy needs and building systems - Manual monitoring is time-intensive and often misses optimization opportunities - Equipment performance degrades over time without systematic detection - No standardized approach to energy optimization across campus buildings
+
+Ideal Solution Vision - Automated analysis of energy consumption patterns against class scheduling data - AI-driven detection of anomalous energy usage indicating waste or equipment issues - Predictive modeling to optimize HVAC schedules based on actual occupancy needs - Dashboard for facilities managers showing optimization opportunities and potential savings - Integration capabilities with existing building automation systems
+
+Data Availability - Energy Data: 2-3 years of building electricity, chilled water, and hot water consumption data - Weather Data: Historical weather information for correlation analysis - HVAC Equipment Data: Boolean status of air handlers and equipment runtime (~1,400 data points) - Class Scheduling: Current semester data available, with potential for historical data - Building Information: 126,000 sq ft multi-floor education building with detailed equipment specifications
+
+Project 2: Utility Rate Intelligence & Cost Optimization
+Project Overview This project focuses on developing an AI system that automatically extracts, processes, and updates utility rate information from utility company tariff documents. The system will use generative AI to parse complex utility rate schedules and create a dynamic pricing database that can accurately calculate the cost impact of energy-saving measures. This addresses a significant pain point where facilities managers must manually track changing utility rates across multiple time-of-use periods, seasons, and rate structures.
+
+Project Objectives - Automate extraction of utility rate data from PDF tariff documents using generative AI - Create a dynamic database of time-of-use rates, demand charges, and fees - Calculate real-time cost impacts of energy consumption at different times of day - Provide accurate ROI calculations for energy efficiency measures - Enable cost-aware energy optimization decisions
+
+Current Workflow - Facilities managers manually review 40+ page utility tariff documents - Rate changes are identified through manual comparison of documents - Energy savings calculations use outdated or average rate assumptions - Cost impact analysis is time-intensive and often inaccurate
+
+Key Pain Points - Utility companies publish rate changes without clear notification of what changed - Complex rate structures include multiple time periods, seasonal variations, and various charges - Manual rate tracking is error-prone and time-intensive - Savings calculations lack precision due to simplified rate assumptions - Different rate structures across utility companies create additional complexity
+
+Ideal Solution Vision - Automated ingestion and parsing of utility tariff PDFs using NLP/generative AI - Real-time database of current utility rates with change tracking - API or interface for integration with energy management systems - Accurate cost calculations for energy savings at specific times and dates - Automated alerts when utility rates change
+
+Data Availability - Utility Tariff Documents: Publicly available from major California utilities (PG&E, SCE, SDG&E) - Historical Rate Data: Available from utility websites for model training - Sample Building Data: Energy consumption patterns for cost calculation validation - Representative Commercial Rates: Focus on typical university/commercial rate structures
+
+Project 3: Equipment Performance Degradation Detection (Advanced)
+Project Overview This advanced project challenges participants to develop machine learning models that can detect equipment performance degradation by analyzing the relationship between energy input and cooling/heating output over time. The system would identify when HVAC equipment is working harder to achieve the same results, indicating maintenance needs or efficiency losses. This represents a more complex thermodynamic modeling challenge suitable for teams with strong technical backgrounds.
+
+Project Objectives - Develop ML models to track equipment efficiency over time - Identify patterns indicating performance degradation before equipment failure - Correlate energy consumption with environmental conditions and building loads - Provide predictive maintenance recommendations - Quantify the energy impact of equipment degradation
+
+Current Workflow - Equipment maintenance is primarily reactive or based on fixed schedules - Performance degradation is often noticed only when comfort complaints arise - No systematic tracking of efficiency metrics over time - Energy increases are attributed to weather or occupancy without deeper analysis
+
+Key Pain Points - Equipment degradation is gradual and difficult to detect without systematic monitoring - Multiple variables affect performance (weather, occupancy, system interactions) - Lack of predictive capabilities leads to reactive maintenance - Energy waste from degraded equipment goes undetected for extended periods
+
+Ideal Solution Vision - Automated monitoring of equipment efficiency metrics - Predictive models that identify degradation trends before failure - Integration of multiple data sources (energy, weather, occupancy proxies) - Maintenance prioritization based on energy impact and degradation severity - ROI calculations for equipment repair vs. replacement decisions
+
+Data Availability - Equipment Performance Data: Fan speeds, valve positions, and operational commands - Energy Consumption: Building-level and potentially equipment-level energy usage - Environmental Data: Weather conditions and proxy occupancy indicators - System Design Data: Equipment specifications and design parameters for efficiency baselines
+
